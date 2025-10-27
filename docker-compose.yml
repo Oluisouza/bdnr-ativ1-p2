@@ -24,6 +24,7 @@ services:
     command: python consumer.py
     environment:
       - MQ_HOST=rabbitmq
+      - PYTHONUNBUFFERED=1
     depends_on:
       - rabbitmq
 
